@@ -40,4 +40,13 @@ return {
 			vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, {})
 		end,
 	},
+  {
+        "soulis-1256/eagle.nvim",
+        config = function()
+            require("eagle").setup({
+                keyboard_mode = true,
+                show_lsp_info = true,  -- Ensure LSP info is shown
+            })
+        end,
+    },
 }
